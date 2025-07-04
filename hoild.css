@@ -1,0 +1,91 @@
+@media all and (max-width: 480px) {
+    body{
+        background-image: url(pexels-photo-396547.jpeg);
+        background-repeat: no-repeat;
+        background-size: cover;
+
+    }
+    ul{
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        box-shadow: 0px px 1px rgb(59, 53, 53);
+    
+    }
+    ul li{
+    margin-left: 10px;
+    margin-top: 27px;
+    
+}
+ul li a{
+    font-size: 5px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+ul li{
+    list-style: none;
+    margin-top: 10px;
+    font-size: 50px;
+}
+.house{
+    color: white;
+    width: 300px;
+    font-size: 20px;
+    margin-right: 300px;
+    margin-top: 50px;
+}
+.logo{
+    color: orange;
+    font-size: 5px;
+    font-family: Arial, Helvetica;
+    padding-left: 2px;
+    float: left;
+    padding-top: 15px;
+}
+.two{
+    color: rgb(68, 99, 99);
+    margin-right: 200px;
+    width: 450px;
+    font-weight: bold;
+    font-size: large;
+}
+.hli{
+    background-color: rgb(116, 173, 24);
+    color: white;
+    font-weight: bold;
+    margin-right: 100px;
+}
+.all{
+    align-items: center;
+    display: flex;
+}
+.ten{
+    background-color: rgb(165, 132, 196);
+    opacity: 0.5;
+    font-weight: bold;
+    font-size: small;
+    color: white;
+    margin: 20px;
+    box-shadow: 1px 2px 5px rgb(94, 94, 86);
+}
+.page{
+    background-color: rgb(165, 132, 196);
+    opacity: 0.5;
+    font-weight: bold;
+    color: white;
+    font-size: small;
+    margin: 20px;
+    box-shadow: 1px 2px 5px rgb(94, 94, 86);
+}
+.kilo{
+    background-color: rgb(165, 132, 196);
+    opacity: 0.5;
+    font-weight: bold;
+    font-size: small;
+    color: white;
+    margin: 20px;
+    box-shadow: 1px 2px 5px rgb(56, 56, 54);
+}
+}

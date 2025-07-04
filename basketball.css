@@ -1,0 +1,19 @@
+body{
+    background-image: url(full-shot-man-playing-basketball_23-2150910650.avif);
+    background-attachment: fixed;
+    margin: 100px;
+
+}
+p{
+    color: yellow;
+}
+h1{
+    color: chartreuse;
+    padding: 20px;
+}
+img{
+    float: right;
+    margin: 5px;
+    padding: none;
+
+}

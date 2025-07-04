@@ -1,0 +1,264 @@
+body{
+    text-align: center;
+}
+.logo{
+    color: orange;
+    font-size: 35px;
+    font-family: Arial, Helvetica;
+    padding-left: 30px;
+    float: left;
+    padding-top: 10px;
+}
+ul{
+    text-align: center;
+    float: left;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 130px;
+    box-shadow: 2px 3px 2px rgb(245, 239, 237);
+}
+ul li{
+    list-style: none;
+    margin-left: 100px;
+    margin-top: 27px;
+    font-size: 14px;
+}
+ul li a{
+    font-size: 140%;
+    text-decoration: none;
+    color: burlywood;
+    font-family: Arial, Helvetica;
+    font-weight: bold;
+    transition: 0.4s ease-in-out;
+}
+ul li a:hover{
+    color: gold;
+    box-shadow: 2px 4px 2px rgb(207, 198, 143)
+}
+.water{
+    text-align: center;
+    font-size: 140px;
+    text-transform: uppercase;
+    text-decoration-thickness: 50px;
+    color: turquoise;
+
+}
+.insid{
+   width: 330px;
+   float: left;
+   margin-left: 100px;
+  margin-top: 30px;
+}
+.btn{
+    width: 100px;
+    height: 40px;
+    border: solid 2px gold;
+    background-color: rgb(151, 134, 34);
+    color: white;
+    font-weight: bold; 
+    margin: 20px;
+}
+b{
+    font-size: larger;
+    font-weight: 300px;
+    color: rgb(2, 75, 2);
+}
+.plo{
+    color: rgb(92, 92, 92);
+    font-size: 25px;
+ 
+}
+.ppp{
+    background-color: chocolate;
+    color: white;
+    width: 120px;
+    height: 50px;
+    margin: 5px;
+    font-size: 13px;
+    font-weight: bold;
+}
+.h1{
+    font-size: 30px;
+    margin-top: 100px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+.background{
+    background-color: aqua;
+}
+.them{
+    color: rgb(92, 92, 92);
+    font-size: 30px;
+}
+.brothe{
+    margin-left:400px;
+    width: 5%;
+    display: flex;
+
+}
+.brothe img{
+    border: 1px solid rgb #3a7fd8;
+}
+.black{
+    background-color: rgb(216, 218, 221);
+    border-radius: 10px;
+    margin-left: 200px;
+    margin-right: 200px;
+}
+.brothe strong{
+    font-size: larger;
+}
+.zone{
+    width: 1100px;
+    font-size: 30px;
+    text-align: center;
+    margin-left: 300px;
+}
+.stn{
+    font-size: 70px;
+    background-color: aqua;
+    margin: 50px;
+
+}
+video{
+    background-color: aqua;
+    width: 70%;
+    margin-bottom: 200px;
+
+}
+
+.daniel p{
+    margin-right: 100px;
+    margin-bottom: 500px;
+    
+}
+.with img{
+    box-shadow: 3px 3px 5px rgb(235, 171, 171);
+    width: 60%;
+    padding-left: 50px;
+    float: left;
+    margin-left: 200px;
+}
+.with{
+    margin-right: 900px;
+
+}
+.letter{
+    margin-right: 300px;
+    color: rgb(146, 136, 78);
+    font-size: 300%;
+}
+.chat{
+    font-size: 25px;
+    color: white
+}
+.mall{
+    margin-top: auto; 
+    font-size: 100px;
+}
+.ffo{
+    background-color: rgb(248, 169, 155);
+    border-radius: 400px;
+    background-size: 20%;
+    
+}
+.sm{
+    font-size: 25px;
+    width: 700px;
+}
+.hello{
+    /*margin-left: 900px;*/
+    margin-bottom: auto;
+}
+.hello img{
+    width: 50%;
+    margin-left: 10px; 
+}
+.gts{
+    background-color: rgb(250, 236, 159);
+    background-size: 70%;
+    border-radius: 70px;
+    display: flex;
+    flex-direction: row;
+}
+.big{
+    color: aqua;
+    margin-left: 110px;
+    font-size: 30px;
+    width: 600px;
+}
+.anothe{
+    background-color: rgb(180, 149, 106);
+    padding: 100px;
+    margin-left: 500px;
+    border-radius: 10%;
+    margin-right: 300px;
+    box-shadow: 4px 5px 2px rgb(245, 25, 188);
+}
+.everyone{
+    border-radius: 30px;  
+    margin: 30px;
+    background-color: rgb(207, 247, 247);
+}
+.kilo{
+    margin-left: 500px;
+    width: 400px;
+    font-size: large;
+    color: rgb(143, 135, 133);
+    padding: 10px;
+    background-color: rgb(250, 250, 244);
+    box-shadow: 4px 5px 2px rgb(245, 25, 188);
+}
+.banned{
+    text-shadow: #3a7fd8;
+    margin-left: 500px;
+    width: 400px;
+    font-size: large;
+    color: rgb(143, 135, 133);
+    background-color: rgb(250, 250, 244);
+    box-shadow: 4px 5px 2px rgb(245, 25, 188);
+}
+.swer{
+    margin-left: 500px;
+    width: 400px;
+    color: rgb(143, 135, 133);
+    font-size: large;
+    background-color: rgb(250, 250, 244);
+    box-shadow: 4px 5px 2px rgb(245, 25, 188);
+}
+.unified{
+    margin-left: 200px;
+    width: 300px;
+    color: rgb(143, 135, 133);
+    font-size: large;
+    background-color: rgb(250, 250, 244);
+    box-shadow: 4px 5px 2px rgb(245, 25, 188);
+    
+}
+.blood{
+    margin-left: 200px;
+    width: 300px;
+    font-size: large;
+    color: rgb(143, 135, 133);
+    background-color: rgb(250, 250, 244);
+    box-shadow: 4px 5px 2px rgb(245, 25, 188);
+}
+.jmup{
+
+    margin-left: 200px;
+    width: 300px;
+    font-size: large;
+    background-color:  rgb(250, 250, 244);
+    color: rgb(143, 135, 133);
+    box-shadow: 4px 5px 2px rgb(245, 25, 188);
+}
+.banke{
+    font-size: 50px;
+    color: rgb(250, 145, 126);
+    text-shadow: 1px 2px 3px rgb(253, 106, 81);
+    font-weight: bold;
+}
+
+
+

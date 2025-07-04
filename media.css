@@ -1,0 +1,66 @@
+@media all and (max-width: 480px) {
+    .parent{
+        align-items: center;
+        justify-content: center;
+          
+    }
+    body{
+        background-image: url('E02877824-GMP-Google-Analytics-Help-Center-Assets-Apr23-Graphic-1.1@300x.svg');
+        background-position: 50px 50px;
+        background-repeat: no-repeat;
+        background-size: 200px
+    }
+    nav a{
+        font-size: 10px;
+    }
+    nav ul{
+        width: 78%;
+    }
+    .phone{
+        width: 300px;
+        display: grid;
+        margin-left: 20px;
+    }
+    .volume{width: 200px; float: left;
+        display: grid;
+        margin-left: 50px;
+    }   
+    .stars{width: 400px;
+        display: grid;
+        margin-left: 20px;
+    }
+
+    .star{width: 400px;
+        display: grid;
+        margin-left: 20px;
+    }
+    .a{width: 200px; float: left;
+        display: grid;
+        margin-left: 20px;
+    }
+    .star iframe{width: 400px; float: left;
+        display: grid;
+        margin-right: 20px;
+    }
+    .how{width: 400px;
+        display: grid;
+        margin-left: 20px;
+    }
+    .volume{
+        width: 400px;
+        margin-right: 160px;
+        float: right;
+        margin-left: 200px;
+
+    }
+    .fly{width: 200px; float: left;
+        display: grid;}
+    .fly img{width: 100px; 
+        display: grid;
+        margin-left: 20px;
+    }
+    .star .description{
+        width: 370px;
+        margin-right: 1000px;
+    }
+}
