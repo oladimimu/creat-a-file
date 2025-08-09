@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-image: url(Elemoro-Community-Junior-Secondary-School3.jpg);
+            background-size: 100%;
+            background-repeat: no-repeat;
+        }
+        .const{
+            background-color: #b8fdb8;
+            background: transparent;
+            padding-top: 10px;
+            padding-bottom: 50px;
+            margin-right: 800px;
+            margin-left: 700px;
+            text-align: center;
+            margin-top: 300px;
+            border: 3px solid #ffc;
+            box-shadow: 4px 2px 5px #000;
+            border-top: none;
+        }
+        input{ 
+            font-size: 20px;
+            font-weight: bolder;
+            background-color: #a8c9a8;
+            border-radius: 10px;
+            color: #ffff;
+            margin: 20px;
+            margin-right: 300px;
+            padding: 15px;
+            padding-left: 20px;
+            padding-right:70px;
+        }
+        input:focus{
+            outline: none;
+            border-color: #031529;
+            box-shadow: 0 0 5px rgba(2, 32, 65, 0.5);
+        }
+        button{
+            padding: 10px;
+            font-weight: bolder;
+            color: #000;
+            background-color: white;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+        button:hover{
+            color: white; 
+            box-shadow: 1px 0px 0px 0px rgb(0.4, 12, 6);
+            background-color: rgb(64, 102, 6);
+        }
+        .result{
+            font-weight: bolder;
+            color: #fff;
+            margin-top: 20px;
+            border: 2px solid green;
+            box-shadow: 0px 1px 2px 1px #031529;
+            border-radius: 10px;
+            padding: 10px;
+            margin-left: 100px;
+            margin-right: 100px;
+        }
+    </style>
+</head>
+<body>
+    <div class="const">
+        <input type="text" id="firstInput">
+        <input type="text" id="secondInput">
+        <div id="result" class="result"></div>
+        <div id="add"></div>
+        <button onclick="display()">click me</button>
+        <button onclick="clearall()">clear</button>
+    </div>
+    <script>
+        const display = () => {
+          let input1 = Number(firstInput.value);
+          let input2 = Number(secondInput.value);
+          let add3 = Number(add.innerText);
+          finalresult = input1 + input2 * input1 - add3;
+          result.innerText = finalresult;
+        }
+        const clearall = () => {
+            firstInput.value = "";
+            secondInput.value = "";
+            result.innerText = "";
+        }
+    </script>
+    
+</body>
+</html>

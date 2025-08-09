@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yes / No</title>
+    <style>
+        body{
+            background-color: #4dfa8179;
+        }
+        .contro{
+            margin-left: 900px;
+            margin-top: 300px;
+            display: grid;
+            margin-right: 800px;
+          
+        }
+        button{
+            padding: 20px;
+            background-color: white;
+            border: none;
+            margin: 10px;
+            padding-left: 30px;
+            padding-right: 30px;
+            box-shadow: 2px 3px 2px 3px #4b3636;
+            font-weight: bolder;
+        }
+        button:hover{
+            background-color: #576cc7;
+            color: white;
+            box-shadow: 2px 3px 2px 3px #027a83;
+        }
+        button:focus{
+            background-color: rgba(212, 212, 50, 0.808);
+            color: rgb(77, 30, 30);
+            box-shadow: 2px 3px 2px 3px #8b2121;
+        }
+        .change{
+            margin-left: 400px;
+            margin-top: 100px;
+        }
+        p{
+            width: 450px;
+            color: rgb(255, 255, 255);
+            
+        }
+        .input1{
+            margin-left: 1400px;
+            position: absolute;
+            margin-top: 60px;
+        }
+        input{
+            padding: 10px;
+            padding-right: 100px;
+            border-top: none;
+            border-left: none;
+            background-color: #60e789;
+            color: #fff;
+            font-weight: bolder;
+        }
+        .all{
+            background-color: #000000;
+            padding: 3px;
+            margin-top: 241px;
+        }
+    </style>
+</head>
+<body>
+    <div class="contro">
+        <button onclick="display()" id="click">false</button>
+    <button onclick="play()" id="myButton">YES</button>
+    </div>
+    <br>
+    <br>
+    <br> 
+    <br>
+    <div class="all">
+        <div class="input1">
+            <input type="text" placeholder="Your adress" id="Your adress">
+        </div>
+        <div class="change">
+            <p>To change a button's text between "Yes" and "No" in JavaScript using an if statement, you can follow these steps: Create an HTML button.</p>
+        </div>
+    </div>
+    <script>
+        const play = () =>{
+            if (myButton.innerText == 'NO') {
+                myButton.innerText = 'YES';
+            } else {
+                myButton.innerText = 'NO';
+            }
+        }
+        const display = () =>{
+            if (click.innerText == "true") {
+                click.innerText = "false";
+            } else{
+                click.innerText = "true";
+            }
+        }
+    </script>
+    
+</body>
+</html>

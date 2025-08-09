@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input{
+            padding-right: 100px;
+            margin: 10px;
+            color: burlywood;
+
+        }
+        div{
+            margin: 2px;
+        }
+        button{
+            background-color: rgb(203, 216, 216);
+            color: rgb(2, 1, 1);
+            font-weight: bold;
+            padding: 5px;
+            padding-left: 10px;
+            margin: 5px;
+        }
+        .one{ 
+            background-color: rgba(189, 178, 165, 0.514);
+            margin-top: 300px;
+            align-items: center;
+            text-align: center;
+            justify-content: center;
+            border: 2px rgb(200, 20, 82);
+            box-shadow: 5px 4px 3px rgb(145, 145, 219);
+            margin-left: 500px;
+            padding-top: 100px;
+            margin-right: 400px;
+
+        }
+    </style>
+</head>
+<body>
+    <div class="one">
+
+    <input id="kule"><br>
+    <br>
+    <input id="ayo">
+    <div id="kenny"></div>
+    <button onclick="tayo()">result</button>
+    </div>
+    <script>
+        const tayo = () => {
+            kenny.innerText = kule.value * ayo.value;
+        }
+    </script>
+</body>
+</html>

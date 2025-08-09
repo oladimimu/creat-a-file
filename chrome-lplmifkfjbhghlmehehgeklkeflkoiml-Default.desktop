@@ -1,0 +1,9 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Version=1.0
+Terminal=false
+Type=Application
+Name=Audiomack
+Exec=/opt/google/chrome/google-chrome --profile-directory=Default --app-id=lplmifkfjbhghlmehehgeklkeflkoiml
+Icon=chrome-lplmifkfjbhghlmehehgeklkeflkoiml-Default
+StartupWMClass=crx_lplmifkfjbhghlmehehgeklkeflkoiml

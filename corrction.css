@@ -1,0 +1,101 @@
+body{
+    background-color: #f8f1f1
+    
+}
+form{
+    
+    margin-left: 999px;
+    margin-top: 100px;
+    margin-right: 500px;
+    background-color: #fff;
+    box-shadow: 1px 1px 10px grey;
+    padding-bottom: 170px;
+    border-radius: 5px;
+    height: 175px;
+    padding-top: 20px;
+   
+}
+input{
+    font-size: 17px;
+    width: 353px;
+    padding: 10px;
+    margin: 5px;
+    padding-top: 20px;
+    border-radius: 5px;
+    border: 1px solid rgba(111, 147, 247, 0.486);
+
+}
+.pdd{
+    margin-left: 20px;
+    padding-left: 10px;
+    padding-right: 1px;
+}
+a{
+text-decoration: none;
+
+}
+.su{
+    margin-left: 30px;
+    background-color: rgb(116, 116, 248);
+    color: rgba(255, 255, 255, 0.87);
+    border: none;
+    font-weight: bold;
+    font-size: larger;
+}
+button{
+    margin-left: 100px;
+    background-color: rgb(192, 151, 17);
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 20px;
+    border: none;
+    padding: 15px;
+    
+}
+hr{
+    color: rgba(180, 180, 207, 0.479);
+    margin: 20px;   
+}
+img{
+    width: 300px;
+    margin-left: 300px;
+    position: absolute;
+    margin-top: 25px;
+}
+p{
+    margin-left: 300px;
+    font-size: 30PX;
+    margin-top: 160px;
+    width:600px;
+    position: absolute;
+    margin-bottom: 100px;
+}
+.f-container{
+    position: absolute;
+   
+   
+}
+.f-pws{
+    color: blue;
+    margin-left: 140px;
+}
+.sub-link{
+    position: absolute;
+    margin-top: 399px;
+    width: 350px;
+    margin-left: 1050px;
+}
+.celebrity{
+    font-weight: bold;
+    color: rgb(39, 38, 38);
+}
+.spa{
+    color: white;
+}
+
+
+
+
+

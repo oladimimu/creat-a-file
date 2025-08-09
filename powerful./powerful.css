@@ -1,0 +1,252 @@
+body{
+    background-image: url(banner1a.jpg);
+    background-repeat: no-repeat;
+
+}
+ nav button:hover{
+    font-weight: bolder;
+    padding: 5px;
+    border-radius: 10px;
+    background-color: #000;
+    box-shadow: 0px 1px 4px rgb(250, 180, 5);
+}
+.btn-light:hover{
+    font-weight: bolder;
+    background-color: rgb(203, 236, 12);
+    color: #fff;
+}
+.Linux:hover{
+    color: gold;
+}
+.days{
+    margin-left: 280px;
+    margin-top: 240px;
+}
+.pro{
+    color: rgb(203, 236, 12);
+    font-weight: bolder;
+    font-size: larger;
+}
+.virtual{
+    color: white;
+    width: 10px;
+    font-weight: bolder;
+    font-size: 55px;
+}
+.Fast{
+    color: white;
+    font-weight: bold;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.all{
+    margin-right: 220px; 
+}
+.small1{
+    font-size: x-small;
+   color: gold;
+}
+small{
+    font-weight: bold;
+    margin-left: 10px;
+}
+.hosting{
+    background-color: rgba(245, 245, 245, 0.986);
+    display: flex;
+}
+.div1{
+    align-items: center;
+    justify-content: center;
+    box-shadow: 2px 1px 4px 1px #999090;
+    background-color: rgba(255, 255, 255, 0.904);
+    margin-top: 100px;
+    margin: 100px;
+}
+
+p{
+    color: #3f3232;
+    margin-left: 20px;
+    font-weight: bold;
+}
+b{
+    color: rgb(116, 114, 114);
+    margin-left: 10px;
+    font-size: large;
+}
+strong{
+    font-size: larger;
+    font-weight: bold;
+    color: rgba(133, 131, 125, 0.938);
+}
+h3{
+    text-align: center;
+}
+.bt{
+    color: white;
+}
+button{
+    text-decoration: none;
+    background-color: rgb(116, 49, 49);
+    color: white;
+    font-weight: bolder;
+    padding: 10px;
+    margin-left: 70px;
+}
+.div2{
+    text-align: center;
+    display: flex;
+    background-color: rgba(3, 18, 54, 0.966);
+}
+.daily{
+    margin-top: 100px;
+    margin-left: 300px;
+    
+}
+.p1{
+    color: white;
+    font-size: larger;
+    font-weight: bolder;
+}
+.div3{
+    padding: 50px;
+    margin-top: 100px;
+    background-color: rgb(3, 18, 54);
+}
+.classs{
+    color: white;
+    font-size: 95x;
+    margin-left: 700px;
+    font-weight: bolder;
+}
+.Mixer{
+    width: 670px;
+    margin-left: 200px;
+    font-weight: bolder;
+}
+.minutes{
+    text-transform: uppercase;
+    font-weight: bolder;
+    width: 570px;
+    margin-left: 200px;
+}
+h5{
+    padding-top: 100px;
+    font-weight: bolder;
+    margin-left: 200px;
+}
+.packages{
+    margin-left: 200px;
+}
+.pac{
+    color: white;
+}
+.img2{
+    float: right;
+    background-color: rgb(189, 189, 245);
+    padding: 100px;
+    margin-bottom: 100px;
+}
+.onice{
+    float: right;
+}
+.sha{
+    color: white;
+    margin-right: 300px;
+    font-weight: bolder;
+}
+
+.free{
+    width: 600px;
+    color: white;
+    font-weight: bolder;
+    text-transform: uppercase;
+
+}
+.img1{
+    margin-left: 100px;
+}
+.offer{
+    color: white;
+    font-weight: bolder;
+    margin-right: 400px;
+    width: 550px;
+}
+.div5{
+    background-color: rgb(2, 11, 36);
+    padding: 100px;
+}
+.more{
+    color: gold;
+    font-weight: bold;
+}
+.center{
+    width: 40%;
+    float: inline-end;
+}
+.solution{
+    padding-top: 200px;
+    margin-left: 170px;
+    width: 500px;
+}
+h6{
+    font-weight: bolder;
+    margin-left: 30px;
+}
+.sql{
+    text-transform: uppercase;
+    font-weight: bolder;
+    margin-left: 30px;
+}
+.when{
+    font-weight: bolder;
+    text-decoration: black;
+}
+.Millions{
+    display: flex;
+    margin-left: 300px;
+    margin-top: 300px;
+}
+.somee{
+    margin: 200px;
+}
+.globe{
+    margin-left: 300px;
+}
+.Million{
+    margin-left: 500px;
+}
+.was{
+    font-weight: bolder;
+    font-size: 100px;
+}
+.newjpj{
+    float: left;
+    
+}
+.confidence{
+    width: 600px;
+    margin-right: 100px;
+}
+.point{
+    background-color: #fffbfb;
+    position: relative;
+    padding-bottom: 150px;
+    padding-top: 5px;
+    margin-left: 640px;
+    margin-right: 260px;
+    margin-top: 170px;
+}
+.Appreciation{
+    margin-right: 900px;
+}
+.desing{
+    color: gold;
+    font-size: 50px;
+    font-weight: bolder;
+}
+.host{
+    font-weight: bolder;
+    text-transform: uppercase;
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Score Tracker</title>
+</head>
+<body>
+    <h1>Student Scores</h1>
+    <div id="studentInput">
+        <input type="text" id="studentName"><br>
+        <button onclick="addStudent()">Add Student</button>
+    </div>
+    <hr>
+    <h2>Student Data</h2>
+    <table id="scoreTable" border="1">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Math</th>
+                <th>Science</th>
+                <th>Total</th>
+                <th>Average</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Student data will be added here by JavaScript -->
+        </tbody>
+    </table>
+    <script>
+        function addStudent() {
+    const studentName = document.getElementById('studentName').value;
+    const mathScore = parseInt(document.getElementById('mathScore').value);
+    const scienceScore = parseInt(document.getElementById('scienceScore').value);
+
+    if (studentName && !isNaN(mathScore) && !isNaN(scienceScore)) {
+        const totalScore = mathScore + scienceScore;
+        const averageScore = totalScore / 2;
+        const status = averageScore >= 70 ? 'Pass' : 'Fail'; // Example pass/fail criteria
+
+        const scoreTableBody = document.querySelector('#scoreTable tbody');
+        const newRow = scoreTableBody.insertRow();
+
+        newRow.insertCell().textContent = studentName;
+        newRow.insertCell().textContent = mathScore;
+        newRow.insertCell().textContent = scienceScore;
+        newRow.insertCell().textContent = totalScore;
+        newRow.insertCell().textContent = averageScore.toFixed(2); // Format average to 2 decimal places
+        newRow.insertCell().textContent = status;
+
+        // Clear input fields
+        document.getElementById('studentName').value = '';
+        document.getElementById('mathScore').value = '';
+        document.getElementById('scienceScore').value = '';
+    } else {
+        alert('Please enter valid student name and scores.');
+    }
+}
+    </script>
+</body>
+</html>
+</body>
+</html>

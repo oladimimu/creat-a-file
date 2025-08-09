@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="firstInput">
+    <input type="text" disabled id="olade">
+    <br>
+    <input type="text" id="secondInput">
+    
+    <button onclick="oladimimu()">click me</button>
+    <br>
+    <br>
+    <br><br>
+
+    <button onclick ="display()" id="myButton">YES</button>
+    <script>
+        const display = () => {
+            if (myButton.innerText == "YES"){
+                myButton.innerText = "NO";
+            } else {
+                myButton.innerText = "YES";
+            }
+        }
+        const oladimimu= () =>{
+            let input1 = Number (firstInput.value);
+            let input2 = Number (secondInput.value);
+            finalresult = input1 * input2 + input1;
+            olade.value = finalresult;
+        }
+    </script>
+    
+</body>
+</html>

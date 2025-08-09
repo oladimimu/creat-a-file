@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input id="first">
+    <input id="second">
+    <input id="third">
+    <input type="text" disabled id="display">
+    <button onclick="add()">click me</button>
+    <button onclick=" clearall()">clear</button>
+    <script>
+        const add= () =>{
+            let firstInput = Number(first.value);
+            let secondInput = Number(second.value);
+            let thirdInput = Number(third.value);
+            let result = firstInput + secondInput + thirdInput;
+            display.value = result;
+        }
+        const clearall = ()=>{
+            first.value = "";
+            second.value = "";
+            third.value = "";
+            display.value = "";
+        }
+    </script>
+    
+</body>
+</html>
